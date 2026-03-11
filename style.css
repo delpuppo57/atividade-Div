@@ -1,0 +1,56 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f2f2f2;
+}
+
+.container{
+    width:800px;
+    margin:auto;
+    border:2px solid black;
+    padding:10px;
+    background:white;
+}
+
+h1{
+    margin-left:10px;
+}
+
+/* DIV 1 */
+.div1{
+    border:3px solid red;
+    width:250px;
+    padding:10px;
+}
+
+/* DIV 2 */
+.div2{
+    border:3px solid red;
+    width:250px;
+    padding:10px;
+    margin-top:10px;
+}
+
+/* DIV 3 */
+.div3{
+    border:3px solid red;
+    padding:10px;
+    margin-top:20px;
+}
+
+/* DIV 4 */
+.div4{
+    border:3px solid red;
+    padding:10px;
+    margin-top:20px;
+}
+
+/* DIV 5 */
+.div5{
+    border:3px solid red;
+    padding:10px;
+    margin-top:20px;
+}
+
+img{
+    width:100%;
+}
